@@ -41,7 +41,7 @@ No external Python packages are required.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone (https://github.com/putriselly/task-tracker-cli)
 ```
 
 ### 2. Navigate to the Project Directory
