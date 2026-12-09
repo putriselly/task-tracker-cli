@@ -2,6 +2,10 @@
 
 A simple command-line application built with Python to manage daily tasks. This project allows users to create, update, delete, and track tasks through terminal commands, with data stored persistently in a JSON file.
 
+## Project URL
+
+GitHub Repository: https://github.com/putriselly/task-tracker-cli
+
 ## Features
 
 - **Add Tasks** : Create new tasks with automatically generated unique IDs.
@@ -41,7 +45,7 @@ No external Python packages are required.
 ### 1. Clone the Repository
 
 ```bash
-git clone (https://github.com/putriselly/task-tracker-cli)
+git clone https://github.com/putriselly/task-tracker-cli
 ```
 
 ### 2. Navigate to the Project Directory
