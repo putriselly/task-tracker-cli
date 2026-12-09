@@ -6,6 +6,10 @@ A simple command-line application built with Python to manage daily tasks. This 
 
 GitHub Repository: https://github.com/putriselly/task-tracker-cli
 
+## Project URL
+
+https://roadmap.sh/projects/task-tracker
+
 ## Features
 
 - **Add Tasks** : Create new tasks with automatically generated unique IDs.
